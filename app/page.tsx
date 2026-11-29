@@ -287,5 +287,5 @@ export default function Home() {
       </div>
     </section>
     <section id="contact" className="section shell contact"><span className="kicker">05 / CONTACT</span><h2>Have a cloud challenge?<br /><span>Let's connect.</span></h2><p>Open to cloud engineering opportunities, architecture conversations and technical collaboration.</p><div className="actions"><a className="primary" href={`mailto:${profile.email}`}>Send an email <ArrowUpRight size={17} /></a><a className="secondary" href={profile.linkedin} target="_blank" rel="noopener noreferrer"><Linkedin size={17} /> Connect on LinkedIn</a></div></section>
-    <footer><div className="shell footerInner"><a className="brand" href="#home">PO<span className="accent">.</span> / CLOUD</a><span>© {new Date().getFullYear()} {profile.name}. Built with Next.js.</span><a href="#home">Back to top ↑</a></div></footer></main >
+    <footer><div className="shell footerInner"><a className="brand" href="#home">PO<span className="accent">.</span> / CLOUD</a><span>© {new Date().getFullYear()} {profile.name}.</span><a href="#home">Back to top ↑</a></div></footer></main >
 }
