@@ -4,7 +4,7 @@ import { ArrowUpRight, Cloud, Github, Linkedin, Mail, Menu, X, ShieldCheck, GitB
 // EDIT THESE VALUES BEFORE PUBLISHING. Do not claim unfinished projects as completed.
 const profile = {
   name: 'Pelumi Oke Papayaw',
-  role: 'AWS Cloud Engineer | Solutions Architect',
+  role: 'Cloud & Software Engineer | AWS · Backend · DevOps',
   email: 'okepelumi5@gmail.com',
   github: 'https://github.com/fhyxx',
   linkedin: 'https://www.linkedin.com/in/oluwapelumioke',
@@ -138,67 +138,73 @@ const projects = [
 
 const skills = [
   {
-    heading: 'AWS Cloud Infrastructure',
+    heading: 'Cloud Infrastructure & Architecture',
     items: [
-      'Amazon EC2',
-      'Amazon S3',
       'Amazon VPC & Networking',
-      'Amazon RDS',
+      'Amazon EC2',
       'AWS IAM',
-      'Elastic Load Balancing',
-      'Auto Scaling',
-      'Amazon Route 53',
+      'Amazon S3',
+      'AWS Lambda',
+      'Amazon DynamoDB',
+      'Amazon Cognito',
+      'Amazon ECS / Fargate',
+      'Amazon ECR',
+      'Amazon API Gateway',
     ],
   },
   {
-    heading: 'DevOps & CI/CD',
+    heading: 'Backend & API Engineering',
+    items: [
+      'Python',
+      'Node.js & Express',
+      'REST API Design',
+      'JWT Authentication & OAuth Scopes',
+      'Input Validation',
+      'Pagination & Error Handling',
+      'OpenAPI 3.1',
+    ],
+  },
+  {
+    heading: 'Frontend Development',
+    items: [
+      'TypeScript',
+      'JavaScript',
+      'React',
+      'Next.js',
+      'Responsive Web Interfaces',
+      'HTML & CSS',
+    ],
+  },
+  {
+    heading: 'DevOps & Delivery',
     items: [
       'Git & GitHub',
-      'CI/CD Pipelines',
       'GitHub Actions',
-      'Deployment Automation',
-      'AWS CodePipeline',
-      'AWS CodeBuild',
+      'Docker',
+      'Amazon ECR & GHCR',
+      'CI/CD Automation',
+      'GitHub Actions OIDC',
     ],
   },
   {
     heading: 'Infrastructure as Code',
     items: [
       'Terraform',
-      'AWS CloudFormation',
-      'Infrastructure Provisioning',
-      'Configuration Management',
+      'Reusable Terraform Modules',
+      'Remote State & State Locking',
+      'IAM Least Privilege',
+      'Infrastructure Validation',
     ],
   },
   {
-    heading: 'Containers & Deployment',
+    heading: 'Testing & Engineering Practices',
     items: [
-      'Docker',
-      'Containerization',
-      'Amazon ECS',
-      'Amazon ECR',
-      'Application Deployment',
-    ],
-  },
-  {
-    heading: 'Security & Monitoring',
-    items: [
-      'IAM Policies',
-      'Security Groups',
-      'Amazon CloudWatch',
-      'AWS CloudTrail',
-      'Cloud Security Best Practices',
-    ],
-  },
-  {
-    heading: 'Solutions Architecture',
-    items: [
-      'Cloud Migration',
-      'High Availability',
-      'Scalability',
-      'Cost Optimization',
-      'Disaster Recovery',
-      'AWS Well-Architected Framework',
+      'Pytest & Moto',
+      'Node.js Test Runner & Supertest',
+      'Ruff & mypy',
+      'Automated Quality Checks',
+      'Technical Documentation',
+      'Architecture & Security Decisions',
     ],
   },
 ];
@@ -206,20 +212,19 @@ const skills = [
 export default function Home() {
   const [menu, setMenu] = useState(false); const nav = ['About', 'Skills', 'Projects', 'Certifications', 'Contact']; return <main>
     <header className="header"><a className="brand" href="#home"><span className="brandmark"><Cloud size={19} /></span> PO<span className="accent">.</span> / CLOUD</a><nav className={menu ? 'nav open' : 'nav'}>{nav.map(n => <a onClick={() => setMenu(false)} key={n} href={'#' + n.toLowerCase()}>{n}</a>)}<a className="navcontact" href={`mailto:${profile.email}`}>Let's talk <ArrowUpRight size={15} /></a></nav><button className="menu" aria-label="Toggle menu" onClick={() => setMenu(!menu)}>{menu ? <X /> : <Menu />}</button></header>
-    <section id="home" className="hero shell"><div className="heroCopy"><div className="eyebrow"><span className="dot" /> AWS CLOUD ENGINEERING · PORTFOLIO</div><p className="hello">HELLO, I'M {profile.name.toUpperCase()}</p><h1>Building secure,<br /><span>scalable cloud</span><br />solutions<span className="accent">.</span></h1><p className="lede">I focus on designing reliable AWS infrastructure, streamlining deployments and aligning cloud decisions with business goals.</p><div className="actions"><a className="primary" href="#projects">Explore projects <ArrowRight size={17} /></a><a className="secondary" href={profile.github} target="_blank" rel="noopener noreferrer"><Github size={17} /> GitHub <ArrowUpRight size={15} /></a></div><div className="social"><a href={profile.linkedin} target="_blank" rel="noopener noreferrer"><Linkedin size={17} /> LinkedIn</a><a href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}&su=${encodeURIComponent('AWS Cloud Portfolio Inquiry')}`}
+    <section id="home" className="hero shell"><div className="heroCopy"><div className="eyebrow"><span className="dot" /> CLOUD & SOFTWARE ENGINEERING · PORTFOLIO</div><p className="hello">HELLO, I'M {profile.name.toUpperCase()}</p><h1>Engineering reliable,<br /><span>cloud-powered</span><br />software<span className="accent">.</span></h1><p className="lede">I build and document practical software systems — from AWS infrastructure and serverless APIs to automated delivery pipelines and data-driven tools. I care about secure design, maintainable code and solutions that solve real problems.</p><div className="actions"><a className="primary" href="#projects">Explore projects <ArrowRight size={17} /></a><a className="secondary" href={profile.github} target="_blank" rel="noopener noreferrer"><Github size={17} /> GitHub <ArrowUpRight size={15} /></a></div><div className="social"><a href={profile.linkedin} target="_blank" rel="noopener noreferrer"><Linkedin size={17} /> LinkedIn</a><a href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}&su=${encodeURIComponent('AWS Cloud Portfolio Inquiry')}`}
       target="_blank"
       rel="noopener noreferrer"><Mail size={17} /> Email</a><a href={profile.resume} download><Download size={17} /> Resume </a></div></div><div className="heroArt" aria-label="Decorative cloud architecture illustration"><div className="orb orb1" /><div className="orb orb2" /><div className="diagram"><div className="diagramTop"><span className="windowdots">● ● ●</span> CLOUD / ARCHITECTURE <span>↗</span></div><div className="diagramBody"><div className="node central"><Cloud size={32} /><strong>AWS CLOUD</strong><small>DESIGN · DEPLOY · OPTIMIZE</small></div><div className="connections"><span /><span /><span /></div><div className="nodes"><div className="node"><ShieldCheck size={23} /><b>SECURE</b><small>IAM + VPC</small></div><div className="node"><Boxes size={23} /><b>SCALE</b><small>COMPUTE</small></div><div className="node"><Activity size={23} /><b>OBSERVE</b><small>MONITORING</small></div></div></div><div className="diagramFoot"><span><span className="dot" /> ARCHITECTURE FIRST</span><span>01 / 03</span></div></div></div></section>
-    <div className="ticker"><div className="shell tickinner">AWS ARCHITECTURE <span>✳</span> CLOUD MIGRATION <span>✳</span> DEVOPS & CI/CD <span>✳</span> CONTAINERIZATION <span>✳</span> COST OPTIMIZATION</div></div>
-    <section id="about" className="section shell"><div className="sectionHead"><span className="kicker">01 / ABOUT</span><h2>Cloud thinking.<br /><span>Business impact.</span></h2></div><div className="aboutGrid"><p className="bodyBig">I am an AWS-focused cloud professional specializing in cloud architecture, infrastructure design, deployment automation and cost optimization. I am passionate about building secure, scalable and reliable cloud solutions that address real business needs.
-      My interests include AWS infrastructure migration, CI/CD pipelines, containerization, cloud security and operational efficiency. Through practical projects, I aim to demonstrate sound architectural decisions, automation, and cost-conscious infrastructure design.</p><div><p>My portfolio explores infrastructure architecture, deployment automation, migration planning and cost-conscious design. I aim to document not just what a solution uses, but why each architectural decision makes sense.</p><p>Explore the projects below as they move from reference designs into tested, documented implementations.</p><a className="textlink" href="#contact">Get in touch <ArrowUpRight size={16} /></a></div></div></section>
-    <section id="skills" className="section alternate"><div className="shell"><div className="sectionHead"><span className="kicker">02 / EXPERTISE</span><h2>Tools of the <span>trade.</span></h2><p>Technologies and focus areas shaping my cloud engineering work.</p></div><div className="skillsGrid">{skills.map((s, i) => <article className="skill" key={s.heading}><div className="skillTop"><span>0{i + 1}</span><Cloud size={23} /></div><h3>{s.heading}</h3><ul>{s.items.map(item => <li key={item}><span className="bullet" />{item}</li>)}</ul></article>)}</div></div></section>
-    <section id="projects" className="section shell"><div className="sectionHead"><span className="kicker">03 / SELECTED WORK</span><h2>Architecture in <span>action.</span></h2><p>Explore the documented AWS deployment, architecture diagram and roadmap for different cloud engineering projects.</p></div><div className="projects">{projects.map(p => { const Icon = p.icon; return <article className="project" key={p.number}><div className="projectVisual"><div className="visualHeader"><span>{p.type}</span><span>{p.number} / 05</span></div><div className="projectIcon"><Icon size={52} strokeWidth={1.2} /></div><div className="visualFooter">AWS / SOLUTION DESIGN <span>↗</span></div></div><div className="projectContent"><div className="projectMeta"><span>{p.type}</span><span className="status">{p.status}</span></div><h3>{p.name}</h3><p>{p.description}</p><div className="tags">{p.stack.map(t => <span key={t}>{t}</span>)}</div><div className="projectLinks">{p.repo ? <a href={p.repo} target="_blank" rel="noopener noreferrer">View GitHub repository <ArrowUpRight size={16} /></a> : <span>Repository coming soon</span>}{p.diagram && <a href={p.diagram} target="_blank" rel="noopener noreferrer">Architecture diagram <ArrowUpRight size={16} /></a>}{p.deployment && <a href={p.deployment} target="_blank" rel="noopener noreferrer">Fresh-account deployment guide <ArrowUpRight size={16} /></a>}{p.demo && <a href={p.demo} target="_blank" rel="noopener noreferrer">Live dashboard demo <ArrowUpRight size={16} /></a>}{p.workflow && <a href={p.workflow} target="_blank" rel="noopener noreferrer">View successful CI/CD run <ArrowUpRight size={16} /></a>}{Array.isArray(p.screenshots) && p.screenshots.map((s) => <a key={s.label} href={s.url} target="_blank" rel="noopener noreferrer">{s.label} <ArrowUpRight size={16} /></a>)}</div></div></article> })}</div></section>
+    <div className="ticker"><div className="shell tickinner">CLOUD ARCHITECTURE <span>✳</span> BACKEND & REST APIs <span>✳</span> DEVOPS & CI/CD <span>✳</span> INFRASTRUCTURE AS CODE <span>✳</span> SOFTWARE ENGINEERING</div></div>
+    <section id="about" className="section shell"><div className="sectionHead"><span className="kicker">01 / ABOUT</span><h2>Systems thinking.<br /><span>Practical engineering.</span></h2></div><div className="aboutGrid"><p className="bodyBig">I am an engineer with a cloud-first foundation and a growing focus across backend and software engineering. I design and build practical systems using AWS, Python, TypeScript, Node.js, REST APIs, containers and infrastructure as code. My work spans application architecture, secure service design, deployment automation and data-driven tooling.</p><div><p>I approach projects end to end: understanding the problem, choosing an appropriate design, implementing and testing the solution, documenting trade-offs, and considering how it will be operated and maintained.</p><p>I am interested in international engineering teams where I can contribute, learn through code review and collaboration, and help deliver reliable software.</p><a className="textlink" href="#contact">Get in touch <ArrowUpRight size={16} /></a></div></div></section>
+    <section id="skills" className="section alternate"><div className="shell"><div className="sectionHead"><span className="kicker">02 / EXPERTISE</span><h2>Tools of the <span>trade.</span></h2><p>Tools and practices I have applied across the projects in this portfolio.</p></div><div className="skillsGrid">{skills.map((s, i) => <article className="skill" key={s.heading}><div className="skillTop"><span>0{i + 1}</span><Cloud size={23} /></div><h3>{s.heading}</h3><ul>{s.items.map(item => <li key={item}><span className="bullet" />{item}</li>)}</ul></article>)}</div></div></section>
+    <section id="projects" className="section shell"><div className="sectionHead"><span className="kicker">03 / SELECTED WORK</span><h2>Engineering work in <span>practice.</span></h2><p>Five projects spanning cloud foundations, migration design, backend APIs, delivery automation and cost analytics. Each entry links to its source code and supporting technical evidence.</p></div><div className="projects">{projects.map(p => { const Icon = p.icon; return <article className="project" key={p.number}><div className="projectVisual"><div className="visualHeader"><span>{p.type}</span><span>{p.number} / 05</span></div><div className="projectIcon"><Icon size={52} strokeWidth={1.2} /></div><div className="visualFooter">AWS / SOLUTION DESIGN <span>↗</span></div></div><div className="projectContent"><div className="projectMeta"><span>{p.type}</span><span className="status">{p.status}</span></div><h3>{p.name}</h3><p>{p.description}</p><div className="tags">{p.stack.map(t => <span key={t}>{t}</span>)}</div><div className="projectLinks">{p.repo ? <a href={p.repo} target="_blank" rel="noopener noreferrer">View GitHub repository <ArrowUpRight size={16} /></a> : <span>Repository coming soon</span>}{p.diagram && <a href={p.diagram} target="_blank" rel="noopener noreferrer">Architecture diagram <ArrowUpRight size={16} /></a>}{p.deployment && <a href={p.deployment} target="_blank" rel="noopener noreferrer">Fresh-account deployment guide <ArrowUpRight size={16} /></a>}{p.demo && <a href={p.demo} target="_blank" rel="noopener noreferrer">Live dashboard demo <ArrowUpRight size={16} /></a>}{p.workflow && <a href={p.workflow} target="_blank" rel="noopener noreferrer">View successful CI/CD run <ArrowUpRight size={16} /></a>}{Array.isArray(p.screenshots) && p.screenshots.map((s) => <a key={s.label} href={s.url} target="_blank" rel="noopener noreferrer">{s.label} <ArrowUpRight size={16} /></a>)}</div></div></article> })}</div></section>
 
     <section id="certifications" className="section alternate">
       <div className="shell">
         <div className="sectionHead">
           <span className="kicker">04 / CREDENTIALS</span>
-          <h2>Certified to <span>architect.</span></h2>
+          <h2>Cloud <span>credentials.</span></h2>
           <p>
             AWS professional certifications demonstrating foundational cloud
             knowledge and solutions architecture expertise.
@@ -286,6 +291,6 @@ export default function Home() {
         </div>
       </div>
     </section>
-    <section id="contact" className="section shell contact"><span className="kicker">05 / CONTACT</span><h2>Have a cloud challenge?<br /><span>Let's connect.</span></h2><p>Open to cloud engineering opportunities, architecture conversations and technical collaboration.</p><div className="actions"><a className="primary" href={`mailto:${profile.email}`}>Send an email <ArrowUpRight size={17} /></a><a className="secondary" href={profile.linkedin} target="_blank" rel="noopener noreferrer"><Linkedin size={17} /> Connect on LinkedIn</a></div></section>
+    <section id="contact" className="section shell contact"><span className="kicker">05 / CONTACT</span><h2>Have a cloud challenge?<br /><span>Let's connect.</span></h2><p>Open to international and remote software engineering, backend, cloud and DevOps opportunities, as well as technical collaboration.</p><div className="actions"><a className="primary" href={`mailto:${profile.email}`}>Send an email <ArrowUpRight size={17} /></a><a className="secondary" href={profile.linkedin} target="_blank" rel="noopener noreferrer"><Linkedin size={17} /> Connect on LinkedIn</a></div></section>
     <footer><div className="shell footerInner"><a className="brand" href="#home">PO<span className="accent">.</span> / CLOUD</a><span>© {new Date().getFullYear()} {profile.name}.</span><a href="#home">Back to top ↑</a></div></footer></main >
 }
