@@ -68,15 +68,6 @@ Open http://localhost:3000. Run a production build before deployment:
 npm run build
 ```
 
-## Deploy with Vercel
-
-1. Import this repository into Vercel.
-2. Confirm Next.js is detected and the project root is selected.
-3. Deploy and inspect the generated URL.
-4. After future pushes, check the deployment result and verify navigation, project links, resume download and responsive layouts.
-
-Do not commit credentials, environment files, Terraform state, plan files or other secrets. Configure any required environment variables in Vercel.
-
 ---
 
 *Project descriptions distinguish implemented, tested, deployed and design-only work. Refer to the individual repositories for the latest technical evidence and limitations.*
