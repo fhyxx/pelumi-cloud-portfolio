@@ -8,7 +8,7 @@ const profile = {
   email: 'okepelumi5@gmail.com',
   github: 'https://github.com/fhyxx',
   linkedin: 'https://www.linkedin.com/in/oluwapelumioke',
-  resume: '/Oke_Pelumi_Papayaw_CV_.pdf',
+  resume: '/Pelumi_Oke_CV_Updated.pdf',
 };
 
 const projects = [
